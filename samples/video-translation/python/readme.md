@@ -119,7 +119,6 @@ Reference function handleCreateTranslationAndIterationAndWaitUntilTerminated in 
 | --source_locale | The source locale of the video file. Locale code follows BCP-47. You can find the text to speech locale list at https://learn.microsoft.com/azure/ai-services/speech-service/language-support?tabs=tts. If not specified, the source locale will be auto-detected from the video file. |
 | --target_locale | The target locale of the translation. Locale code follows BCP-47. You can find the text to speech locale list at https://learn.microsoft.com/azure/ai-services/speech-service/language-support?tabs=tts. |
 | --voice_kind | Translation voice kind. Valid values: PlatformVoice, PersonalVoice. |
-| --enable_lip_sync | Indicate whether to enable lip sync. If not provided, the default value is false to disable the lip sync. |
 | --enable_emotional_platform_voice | This parameter specifies whether to enable emotion for platform voice. By default, the server determines whether to apply emotion based on the target locale to optimize quality. If not specified, the API will automatically decide whether to enable emotional expression on the server side. |
 | --speaker_count | Number of speakers in the video. If not provided, it will be auto-detected from the video file. |
 | --subtitle_max_char_count_per_segment | Subtitle max display character count per segment. If not provided, it will use the language dependent default value. |
